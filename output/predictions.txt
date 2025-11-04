@@ -1,0 +1,4 @@
+https://open.example.edu -> Benign
+http://login.bank.verify-update.com -> Suspicious
+http://free-prize.example -> Suspicious
+http://accounts.example.com -> Benign
